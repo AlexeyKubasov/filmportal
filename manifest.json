@@ -1,0 +1,13 @@
+{
+    "name":"FilmPortal",
+    "description":"FilmPortal - ваш лучший помощник в выборе фильма",
+    "display":"standalone",
+    "background-color":"#fff",
+    "orientation": "portrait-primary",
+    "icons": [
+        {
+            "src":"icons/logoManifest.png",
+            "sizes":"192x192"
+        }
+    ]
+}

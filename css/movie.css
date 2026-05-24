@@ -1,0 +1,145 @@
+:root{
+    --mainColor:#147FCA;
+    --accentColor:#F4BF12;
+    --secondColor:#fff;
+    --darkColor:#312E2E;
+    --accentHover:#D8A80C;
+    --lightColor:#F47B12;
+    --transition:0.3s;
+}
+
+.movie_detail {
+    margin-top: 55px;
+}
+
+.movie_detail-title {
+    margin-left: 15px;
+    font-size: 36px;
+    font-weight: 600;
+    color: var(--darkColor);
+}
+
+.movie_detail-info {
+    margin: 45px 0 60px 10px;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    align-items: center;
+}
+
+.movie_detail-poster {
+    width: 350px;
+    height: 460px;
+}
+
+.movie_detail-description {
+    font-size: 28px;
+    color: var(--darkColor);
+}
+
+.movie_detail-genre {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.movie_detail-genre-title {
+    margin-left: 40px;
+    margin-right: 25px;
+    font-size: 28px;
+    font-weight: 600;
+    color: var(--darkColor);
+}
+
+.genre {
+    font-size: 24px;
+    font-weight: 600;
+    padding: 8px 18px;
+    background-color: var(--mainColor);
+    border-radius: 5px;
+    color: var(--secondColor);
+}
+
+.movie_detail-facts {
+    margin-top: 85px;
+    display: flex;
+    gap: 60px;
+    justify-content: center;
+    align-items: center;
+}
+
+.movie_facts-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.movie_facts-item-title {
+    font-size: 28px;
+    color: var(--darkColor);
+}
+
+.movie_facts-item-info {
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.movie_detail-rating-stars {
+    margin-top: 60px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.star {
+    width: 55px;
+    height: 55px;
+}
+
+.movie_detail-rating-text {
+    margin-top: 30px;
+    font-weight: 700;
+    font-size: 36px;
+    color: var(--darkColor);
+    text-align: center;
+    margin-bottom: 100px;
+}
+
+.movie_detail-actor {
+    margin: 100px 0;
+}
+
+.movie_detail-actor-title {
+    font-size: 30px;
+    color: var(--darkColor);
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+
+.movie_actors-list {
+    margin-left: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    /* grid-template-columns: repeat(auto-fill, 1fr); */
+    gap: 25px;
+}
+
+.movie_actors-list li {
+    background-color: var(--lightColor);
+    padding: 7px;
+    border-radius: 5px;
+    text-align: center;
+    align-self: center;
+} 
+
+.movie_actors-item {
+    color: var(--darkColor);
+    font-weight: 500;
+    /* align-self: center;
+    text-align: center; */
+    padding: 7px;
+}

@@ -1,0 +1,295 @@
+:root{
+    --mainColor:#147FCA;
+    --accentColor:#F4BF12;
+    --secondColor:#fff;
+    --darkColor:#312E2E;
+    --accentHover:#D8A80C;
+    --lightColor:#F47B12;
+    --transition:0.3s;
+}
+
+body {
+    font-family: 'Montserrat', 'sans-serif';
+    color: var(--darkColor);
+}
+
+header {
+    padding: 21px 0;
+    background-color: var(--mainColor);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+ 
+.header_menu-list {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 35px;
+    align-items: center;
+}
+
+.header_menu-link {
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--secondColor);
+    transition-duration: var(--transition);
+}
+
+.header_menu-link:hover, .footer_menu-link:hover{
+    color: var(--accentColor);
+}
+
+.header_cta, .hero_cta, .film_card-button, .sendForm {
+    font-family: 'Montserrat', sans-serif;
+    padding: 8px 14px;
+    font-size: 18px;
+    border-radius: 5px;
+    color: var(--darkColor);
+    background-color: var(--accentColor);
+    border: none;
+    cursor: pointer;
+    transition-duration: var(--transition);
+    font-weight: 500;
+}
+
+.header_cta:hover, .hero_cta:hover, .film_card-button:hover, .sendForm:hover {
+    background-color: var(--accentHover);
+}
+
+.header_burger-menu {
+    width: 40px;
+    display: none;
+    position: relative;
+}
+
+.header_burger-menu-active{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    position: absolute;
+    right: 0;
+    background-color: var(--darkColor);
+    min-width: 150px;
+    padding: 10px 30px;
+    margin-top: 10px;
+}
+
+.hero{
+    background-color: var(--lightColor);
+    padding: 40px 0;
+}
+
+.hero .container {
+    display: flex;
+    align-items: center;
+    gap: 130px;
+}
+
+.hero-text{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: start;
+}
+
+h1 {
+    font-size: 56px;
+    font-weight: 600;
+}
+
+h3 {
+    font-size: 48px;
+    font-weight: 400;
+}
+
+.hero_cta, .sendForm {
+    background-color: var(--secondColor);
+}
+
+.films {
+    margin: 85px 0;
+}
+
+.film_title, .feedback_title {
+    font-size: 32px;
+    font-weight: 600;
+}
+
+.films_card-grid {
+    margin: 26px 10px 0 10px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.film_card{
+    padding: 15px 30px;
+    border-radius: 5px;
+    border: 3px solid var(--accentColor);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.film_card-img{
+    max-width: 220px;
+    max-height: 270px;
+}
+
+.film_card-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.film_card-title {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.film_card-year {
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 16px;
+}
+
+.films-pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    margin-top: 37px;
+}
+
+.film_pagination_number {
+    border-radius: 100%;
+    border: 1px solid var(--accentColor);
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.pag_active {
+    background-color: var(--accentColor);
+}
+
+.feedback .container {
+    background-color: var(--lightColor);
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.feedback_info {
+    font-size: 20px;
+    margin-top: 15px;
+}
+
+.feedback_forms {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 15px;
+}
+
+.forms_name, .forms_email {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+#name, #email {
+    border-radius: 5px;
+    padding: 10px;
+    width: 250px;
+    border: none;
+}
+
+label {
+    font-weight: 500;
+    font-size: 20px;
+}
+
+.sendForm {
+    margin-top: 30px;
+}
+
+
+
+
+
+
+/* Футер */
+footer{
+    padding: 30px 0 15px 0;
+    background-color: var(--mainColor);
+}
+
+footer .container {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.footer_wrapper-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer_menu-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+}
+
+.footer_menu-link {
+    font-size: 16px;
+    color: var(--secondColor);
+    transition-duration:var(--transition);
+    font-weight: 400;
+}
+
+.contact {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+}
+
+.footer_contact-link {
+    color: var(--secondColor);
+    font-size: 16px;
+}
+
+.social_group {
+    display: flex;
+    gap: 5px;
+}
+
+.footer_wrapper-bottom {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer_polyt, .footer_copyright {
+    color: var(--secondColor);
+}
+

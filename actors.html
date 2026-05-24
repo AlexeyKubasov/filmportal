@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Актеры</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/font.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/actors.css">
+    <link rel="stylesheet" href="css/media.css">
+    <link rel="shortcut icon" href="icons/logo.svg" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <a href="index.html" class="header_logo"><img src="icons/logo.svg" alt="logo" class="logo" width="50px"></a>
+            <nav class="header_menu">
+                <img src="icons/burger_menu.svg" alt="" class="header_burger-menu">
+                <ul class="header_menu-list">
+                    <li class="header_menu-item"><a href="index.html" class="header_menu-link">Фильмы</a></li>
+                    <li class="header_menu-item"><a href="top_250.html" class="header_menu-link">ТОП-250</a></li>
+                    <li class="header_menu-item"><a href="#" class="header_menu-link">О платформе</a></li>
+                </ul>
+            </nav>
+            <button class="header_cta">Подписаться</button>
+        </div>
+    </header>
+    <main>
+        <section class="actors">
+            <div class="container">
+                <h1 class="actor_title">Актерcкий состав</h1>
+                <div class="actors-list"></div>
+            </div>
+        </section>
+        <div class="actor_modal">
+            <div class="actor_modal-content">
+                <button class="actor_modal-close">X</button>
+                <div class="actor_modal-info">
+                    <div class="actor_modal-photo-container">
+                        <img src="" alt="" class="actor_modal-photo">
+                    </div>
+                    <div class="actor_modal-text">
+                        <h2 class="actor_modal-name"></h2>
+                        <p>Дата рождения: <span class="actor_modal-birthday"></span></p>
+                        <p>Место рождения: <span class="actor_modal-birthplace"></span></p>
+                        <p class="actor_modal-biography"></p>
+                        <h3 class="actor_modal_films-title">Фильмография:</h3>
+                        <ul class="actor_modal-films"></ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </main>
+    <footer>
+        <div class="container">
+            <div class="footer_wrapper-top">
+                <a href="index.html" class="footer_logo"><img src="icons/logo.svg" alt="logo" class="logo" width="50px"></a>
+                <nav class="footer_menu">
+                    <ul class="footer_menu-list">
+                        <li><a href="index.html" class="footer_menu-link">Фильмы</a></li>
+                        <li><a href="top_250.html" class="footer_menu-link">ТОП-250</a></li>
+                        <li><a href="#" class="footer_menu-link">О платформе</a></li>
+                    </ul>
+                </nav>
+                <div class="contact">
+                    <a href="mailto:" class="footer_contact-link">portal@film.ru</a>
+                    <a href="tel:" class="footer_contact-link">8 (800) 600 07 51</a>
+                    <div class="social_group">
+                        <a href="https://vk.com/feed" class="footer_contacts-item"><img src="icons/vk.svg" alt="vk logo" width="28px"></a>
+                        <a href="https://t.me/telegram" class="footer_contacts-item"><img src="icons/telegram.svg" alt="tg logo" width="28px"></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer_wrapper-bottom">
+                <a href="#" class="footer_polyt">Политика конфиденциальности</a>
+                <p class="footer_copyright">FilmPortal © 2026 </p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/api.js"></script> 
+    <script src="js/burger.js"></script>
+    <script src="js/actors.js"></script>
+</body>
+</html>

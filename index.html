@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FilmPortal - ваш лучший помощник в выборе фильма">
+    <meta name="author" content="FilmPortal">
+    <meta name="robots" content="index, follow">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/font.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/media.css">
+    <link rel="shortcut icon" href="icons/logo.svg" type="image/x-icon">
+    <title>Film Portal</title>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <a href="#" class="header_logo"><img src="icons/logo.svg" alt="logo" class="logo" width="50px"></a>
+            <nav class="header_menu">
+                <img src="icons/burger_menu.svg" alt="" class="header_burger-menu">
+                <ul class="header_menu-list">
+                    <li class="header_menu-item"><a href="#films" class="header_menu-link">Фильмы</a></li>
+                    <li class="header_menu-item"><a href="top_250.html" class="header_menu-link">ТОП-250</a></li>
+                    <li class="header_menu-item"><a href="#feedback" class="header_menu-link">О платформе</a></li>
+                </ul>
+            </nav>
+            <button class="header_cta">Подписаться</button>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="container">
+                <img src="img/hero-img.png" alt="hero-img" class="img-hero" width="400px">
+                <div class="hero-text">
+                    <h1>FilmPortal</h1>
+                    <h3>Лучший помощник при выборе кино</h3>
+                    <button class="hero_cta">Подписаться</button>
+                </div>
+            </div>
+        </section>
+        <section class="films" id="films">
+            <div class="container">
+                <h2 class="film_title">Каталог фильмов</h2>
+                <div class="films_card-grid"></div>
+                <div class="films-pagination">
+                    <div class="film_pagination_number number-1 pag_active">1</div>
+                    <div class="film_pagination_number number-2">2</div>
+                    <div class="film_pagination_number number-3">3</div>
+                    <div class="film_pagination_number number-4">4</div>
+                    <div class="film_pagination_number number-5">5</div>
+                </div>
+            </div>
+        </section>
+        <section class="feedback" id="feedback">
+            <div class="container">
+                <h2 class="feedback_title">Обратная связь</h2>
+                <p class="feedback_info">При подписке на рассылку, вы будете регулярно получать сообщения о новых фильмах и новинках нашего сайта</p>
+                <form class="feedback_forms">
+                    <div class="forms_name">
+                        <label for="name">Ваше имя</label>
+                        <input type="text" placeholder="Введите имя" id="name">
+                    </div>
+                    <div class="forms_email">
+                        <label for="email">Ваш email</label>
+                        <input type="email" placeholder="Введите почту" id="email">
+                    </div>
+                    <button class="sendForm">Отправить</button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container">
+            <div class="footer_wrapper-top">
+                <a href="#" class="footer_logo"><img src="icons/logo.svg" alt="logo" class="logo" width="50px"></a>
+                <nav class="footer_menu">
+                    <ul class="footer_menu-list">
+                        <li><a href="#" class="footer_menu-link">Фильмы</a></li>
+                        <li><a href="top_250.html" class="footer_menu-link">ТОП-250</a></li>
+                        <li><a href="#" class="footer_menu-link">О платформе</a></li>
+                    </ul>
+                </nav>
+                <div class="contact">
+                    <a href="mailto:" class="footer_contact-link">portal@film.ru</a>
+                    <a href="tel:" class="footer_contact-link">8 (800) 600 07 51</a>
+                    <div class="social_group">
+                        <a href="https://vk.com/feed" class="footer_contacts-item"><img src="icons/vk.svg" alt="vk logo" width="28px"></a>
+                        <a href="https://t.me/telegram" class="footer_contacts-item"><img src="icons/telegram.svg" alt="tg logo" width="28px"></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer_wrapper-bottom">
+                <a href="#" class="footer_polyt">Политика конфиденциальности</a>
+                <p class="footer_copyright">FillmPortal © 2026 </p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/api.js"></script>
+    <script src="js/burger.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
