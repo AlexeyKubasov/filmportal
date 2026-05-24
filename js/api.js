@@ -1,4 +1,4 @@
-const API_KEY = "e2f1be4a-911f-4285-89ca-11e4eca8eb56"
+const API_KEY = "6871bc83-4399-496b-b9a3-a3ad69e66277"
 
 /* 
 08be589b-92c3-4e1f-9981-7458dc063528
